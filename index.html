@@ -1,17 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Zepto - 10 Minutes Delivery</title>
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./style.css">
   <link rel="shortcut icon" href="./assets/zepto-favicon.webp" type="image/x-icon">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
   <!-- !NAVBAR -->
   <nav>
@@ -30,8 +28,12 @@
         <a href="./Products.html">Products</a>
       </aside>
       <aside id="user-cart">
-        <i class="fa-regular fa-user"></i>
-        <i class="fa-solid fa-cart-shopping"></i>
+        <i class="fa-solid fa-heart"
+   onclick="location.assign('./Wishlist.html')"></i>
+        <div class="cart-icon" onclick="location.assign('./Cart.html')">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="cart-count">0</span>
+        </div>
       </aside>
     </section>
   </nav>
@@ -41,6 +43,7 @@
       <img src="./assets/hero-background-1.png" alt="banner1">
       <img src="./assets/hero-background-2.png" alt="banner2">
       <img src="./assets/hero-background-1.png" alt="banner3">
+      <img src="./assets/hero-background-2.png" alt="banner2">
     </div>
   </header>
   <!-- !CATEGORY -->
@@ -75,11 +78,12 @@
     </div>
   </section>
   <!-- !FOOTER -->
-   <footer>
+  <footer>
     <h2>Zepto</h2>
     <p>&copy; 2026 | 10 Minutes Delivery</p>
     <p>194 products across 24 categories.</p>
-   </footer>
+  </footer>
   <script src="./script.js"></script>
+  <script src="./location.js"></script>
 </body>
 </html>
